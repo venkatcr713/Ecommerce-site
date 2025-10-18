@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-black transition-colors duration-300 dark:bg-gray-900 dark:text-white;
+}
